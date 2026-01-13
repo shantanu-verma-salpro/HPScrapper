@@ -77,7 +77,7 @@ public:
         return std::make_unique<Node>(siblingNode,document_,collection_);
     }
 
-    const std::string getAttribute(const std::string& name) const {
+    inline const std::string getAttribute(const std::string& name) const {
         if(!isElementNode(node_)) return {};
 
         auto* element = lxb_dom_interface_element(node_);
@@ -135,15 +135,16 @@ public:
         return mp;
     }
 
-    const std::string text() const{
+    inline const std::string text() const{
         std::string str;
+        str.reserve(256);  // Pre-allocate for typical text content
         lxb_char_t * s {nullptr};
         std::size_t len = 0;
         lxb_dom_node_t* childNode = lxb_dom_node_first_child(node_);
         while(childNode!=nullptr){
             if(isTextNode(childNode)){
                 s = lxb_dom_node_text_content(childNode,&len);
-                str += std::string(reinterpret_cast<const char*>(s),len);
+                str.append(reinterpret_cast<const char*>(s),len);
             }
             childNode = lxb_dom_node_next(childNode);
         }
@@ -194,17 +195,18 @@ public:
         
         auto linksNodeList = this->getElementsByTagName("a");
         if (linksNodeList) {
+            matchingLinks.reserve(linksNodeList->length());  // Pre-allocate
             for (std::size_t i = 0; i < linksNodeList->length(); ++i) {
                 auto linkNode = linksNodeList->item(i);
                 if (linkNode) {
                     std::string url = linkNode->getAttribute("href");
                     if (pattern.empty() || std::regex_match(url, regexPattern)) {
-                        matchingLinks.push_back(url);
+                        matchingLinks.push_back(std::move(url));  // Move instead of copy
                     }
                 }
             }
         }
-        return std::make_unique<std::vector<std::string>>(matchingLinks);
+        return std::make_unique<std::vector<std::string>>(std::move(matchingLinks));
     }
 
 private:

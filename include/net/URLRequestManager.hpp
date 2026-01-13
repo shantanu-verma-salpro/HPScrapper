@@ -4,13 +4,17 @@
 #include <deque>
 #include <unordered_set>
 #include <iostream>
+#include <string_view>
 
 class URLRequestManager {
     std::deque<std::pair<std::string, size_t>> url_queue;
     std::unordered_set<std::string> visited_urls;
 
 public:
-    explicit URLRequestManager() = default;
+    explicit URLRequestManager() {
+        // Pre-allocate space for typical workloads
+        visited_urls.reserve(10000);
+    }
     URLRequestManager(const URLRequestManager&) = delete;
     URLRequestManager& operator=(const URLRequestManager&) = delete;
 

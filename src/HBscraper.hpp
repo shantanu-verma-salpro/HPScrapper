@@ -6,6 +6,9 @@
 #include <vector>
 #include <memory>
 #include <stdexcept>
+#include <string_view>
+#include <chrono>
+#include <unordered_set>
 
 #include "../include/async/EventLoop.hpp"
 #include "../include/async/TimerWrapper.hpp"
@@ -20,6 +23,9 @@
 
 #include "../include/parser/Document.hpp"
 #include "../include/parser/Parser.hpp"
+
+#include "../include/utils/LRUCache.hpp"
+#include "../include/utils/PerformanceMetrics.hpp"
 
 
 class Async{
@@ -36,6 +42,12 @@ class Async{
     Parser parser {};
     bool print_req_info { true };
     std::ostream* out { &std::cout };
+    
+    // Performance optimizations
+    LRUCache<std::string, std::string> responseCache_{1000, std::chrono::seconds(300)};
+    bool responseCachingEnabled_{false};
+    bool metricsEnabled_{false};
+    std::unordered_set<std::string> pendingRequests_;  // For request deduplication
 
     using Sclb = std::function<void(const CurlEasyHandle::Response& response , Async& , Document&)>;
     using Fclb = std::function<void(const CurlEasyHandle::Response& response , Async&)>;
@@ -57,6 +69,23 @@ class Async{
     static void processSuccessfulRequest(const CurlEasyHandle::Response& response, Async* self){    
         if (response.responseCode != 200)
             return;
+            
+        // Record metrics
+        if (self->metricsEnabled_) {
+            auto& metrics = PerformanceMetrics::getInstance();
+            metrics.recordSuccess(response.totalTime * 1000);  // Convert to ms
+            metrics.recordBytesReceived(response.bytesRecieved);
+            metrics.recordBytesSent(response.bytesSent);
+        }
+        
+        // Cache response if enabled
+        if (self->responseCachingEnabled_) {
+            self->responseCache_.put(response.url, response.message);
+        }
+        
+        // Remove from pending requests
+        self->pendingRequests_.erase(response.url);
+        
         Document dom = self->parser.createDOM(response.message);
         if(self->onSuccessclb) self->onSuccessclb(response, *self, dom);     
     }
@@ -64,6 +93,15 @@ class Async{
     static void processFailedRequest(const CurlEasyHandle::Response& response , CURLMsg *m , Async* self){
         const std::string message ("Connection failure (" + std::string(curl_easy_strerror(m->data.result)) + "): " + response.url);
         *(self->out) << message << '\n';
+        
+        // Record metrics
+        if (self->metricsEnabled_) {
+            PerformanceMetrics::getInstance().recordFailure();
+        }
+        
+        // Remove from pending requests
+        self->pendingRequests_.erase(response.url);
+        
         if(self->onFailureclb) self->onFailureclb(response, *self);
     }
 
@@ -89,9 +127,36 @@ class Async{
     void processURLs() {
         CurlEasyHandle* handle;
         while (url_manager.hasURLs() && !pool.isEmpty()) {
-            auto handle = pool.acquire();
             auto url_pair = url_manager.popURL();
-            handle->setUrl(url_pair.first.c_str() , url_pair.second);
+            const auto& url = url_pair.first;
+            
+            // Check cache first
+            if (responseCachingEnabled_) {
+                auto cached = responseCache_.get(url);
+                if (cached.has_value()) {
+                    if (metricsEnabled_) {
+                        PerformanceMetrics::getInstance().recordCacheHit();
+                    }
+                    // Skip processing, already have cached response
+                    continue;
+                }
+                if (metricsEnabled_) {
+                    PerformanceMetrics::getInstance().recordCacheMiss();
+                }
+            }
+            
+            // Request deduplication - skip if already in flight
+            if (pendingRequests_.count(url) > 0) {
+                continue;
+            }
+            pendingRequests_.insert(url);
+            
+            if (metricsEnabled_) {
+                PerformanceMetrics::getInstance().recordRequest();
+            }
+            
+            auto handle = pool.acquire();
+            handle->setUrl(url.c_str(), url_pair.second);
             CurlEasyHandle* h = handle.release();
             multi.addHandle(h->get());
         }
@@ -364,6 +429,51 @@ public:
         processURLs();
     }
 
+    // Performance optimization methods
+    
+    void enableResponseCaching(bool enable) noexcept {
+        responseCachingEnabled_ = enable;
+    }
+    
+    void setResponseCacheSize(size_t size) {
+        responseCache_.setCapacity(size);
+    }
+    
+    void setResponseCacheTTL(std::chrono::seconds ttl) {
+        responseCache_.setTTL(ttl);
+    }
+    
+    void clearResponseCache() {
+        responseCache_.clear();
+    }
+    
+    void enableMetrics(bool enable) noexcept {
+        metricsEnabled_ = enable;
+    }
+    
+    std::string getPerformanceMetrics() const {
+        return PerformanceMetrics::getInstance().getSummary();
+    }
+    
+    void resetMetrics() {
+        PerformanceMetrics::getInstance().reset();
+    }
+    
+    void enableParserCaching(bool enable) noexcept {
+        parser.enableCaching(enable);
+    }
+    
+    void setParserCacheSize(size_t size) {
+        parser.setCacheSize(size);
+    }
+    
+    void setParserCacheTTL(std::chrono::seconds ttl) {
+        parser.setCacheTTL(ttl);
+    }
+    
+    void clearParserCache() {
+        parser.clearCache();
+    }
    
 };
 
