@@ -6,6 +6,9 @@
 #include <memory>
 #include <vector>
 #include <functional>
+#include <sys/socket.h>
+#include <netinet/in.h>
+#include <netinet/tcp.h>
 
 enum HTTP {
     HTTP1 = CURL_HTTP_VERSION_1_0,
@@ -49,9 +52,40 @@ class CurlEasyHandle {
         setOption(CURLOPT_CONNECTTIMEOUT_MS, 6000, "CURLOPT_CONNECTTIMEOUT_MS");
         setOption(CURLOPT_EXPECT_100_TIMEOUT_MS, 0L, "CURLOPT_EXPECT_100_TIMEOUT_MS");
         setOption(CURLOPT_AUTOREFERER, 1L, "CURLOPT_AUTOREFERER");
+        
         #if LIBCURL_VERSION_NUM >= 0x071900
             setOption(CURLOPT_TCP_KEEPALIVE, 1L, "CURLOPT_TCP_KEEPALIVE");
+            setOption(CURLOPT_TCP_KEEPIDLE, 120L, "CURLOPT_TCP_KEEPIDLE");
+            setOption(CURLOPT_TCP_KEEPINTVL, 60L, "CURLOPT_TCP_KEEPINTVL");
         #endif
+        
+        // Enable DNS caching
+        setOption(CURLOPT_DNS_CACHE_TIMEOUT, 600L, "CURLOPT_DNS_CACHE_TIMEOUT");
+        
+        // Enable SSL session reuse
+        setOption(CURLOPT_SSL_SESSIONID_CACHE, 1L, "CURLOPT_SSL_SESSIONID_CACHE");
+        
+        // Enable connection reuse
+        setOption(CURLOPT_FORBID_REUSE, 0L, "CURLOPT_FORBID_REUSE");
+        setOption(CURLOPT_FRESH_CONNECT, 0L, "CURLOPT_FRESH_CONNECT");
+        
+        // Optimize socket options
+        setOption(CURLOPT_SOCKOPTFUNCTION, sockopt_callback, "CURLOPT_SOCKOPTFUNCTION");
+    }
+    
+    static int sockopt_callback(void *clientp, curl_socket_t curlfd, curlsocktype purpose) {
+        if (purpose == CURLSOCKTYPE_IPCXN) {
+            int opt = 1;
+            // Enable TCP_FASTOPEN if available
+            #ifdef TCP_FASTOPEN
+                setsockopt(curlfd, IPPROTO_TCP, TCP_FASTOPEN, &opt, sizeof(opt));
+            #endif
+            // Increase socket buffer sizes for better throughput
+            int bufsize = 256 * 1024;
+            setsockopt(curlfd, SOL_SOCKET, SO_RCVBUF, &bufsize, sizeof(bufsize));
+            setsockopt(curlfd, SOL_SOCKET, SO_SNDBUF, &bufsize, sizeof(bufsize));
+        }
+        return CURL_SOCKOPT_OK;
     }
 
     void initialiseInitialOptions() noexcept{
@@ -74,7 +108,8 @@ public:
     curl_handle_(curl_easy_init(), &curl_easy_cleanup),
     headers_(nullptr, &curl_slist_free_all)
     {
-            buf.reserve(buffer_sz);
+            // Pre-allocate with extra capacity to reduce reallocations
+            buf.reserve(buffer_sz * 2);
             if (!curl_handle_) throw std::runtime_error("Failed to initialize curl handle.");
                 initialiseInitialOptions();
     }
@@ -206,11 +241,11 @@ public:
 
     void setGet(const bool val) noexcept{
         setOption(CURLOPT_HTTPGET, val, "CURLOPT_HTTPGET");
-	}
-	
-	void setPost(const bool val) noexcept{
+    }
+    
+    void setPost(const bool val) noexcept{
         setOption(CURLOPT_POST, val, "CURLOPT_POST");
-	}
+    }
 
     void reset() noexcept{
         curl_easy_reset(curl_handle_.get());

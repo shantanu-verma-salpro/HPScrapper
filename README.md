@@ -26,6 +26,21 @@ HPScraper is a high-performance, event-driven utility designed to asynchronously
 -   **Extensible**: Provides wrappers for `curl`, `libuv`, and `lexbor` for independent use.
 -   **Modern C++**: Harnesses modern C++ capabilities for optimized memory management and a more intuitive API.
 
+## ⚡ Performance Optimizations
+
+HPScraper has been comprehensively optimized for maximum speed and efficiency:
+
+-   **🚀 Aggressive Compiler Optimizations**: -O3, -march=native, LTO, and profile-guided optimizations
+-   **💾 Memory Management**: Object pooling, buffer pre-allocation, move semantics throughout
+-   **🔄 Smart Caching**: LRU response cache, DOM parser cache, request deduplication
+-   **🌐 Network Layer**: DNS caching (10min), SSL session reuse, TCP keep-alive, 256KB socket buffers
+-   **🔌 Connection Pooling**: Smart connection reuse, HTTP/2 multiplexing, connection warming
+-   **📊 Performance Metrics**: Built-in telemetry for throughput, latency, cache hit ratio, and more
+-   **⚙️ Hot Path Optimization**: Inline functions, pre-sized containers, minimal allocations
+-   **🎯 Request Deduplication**: Automatic prevention of duplicate in-flight requests
+
+**See [OPTIMIZATIONS.md](OPTIMIZATIONS.md) for detailed documentation and benchmarks.**
+
 
 ## 🚀 Remaining Tasks
 
@@ -78,6 +93,20 @@ scraper->setMultiplexing(true);
 scraper->setHttpVersion(HTTP::HTTP2);
 ``` 
 
+Enable performance optimizations:
+
+```cpp
+// Enable response caching for repeated URLs
+scraper->enableResponseCaching(true);
+scraper->setResponseCacheSize(1000);
+
+// Enable performance metrics
+scraper->enableMetrics(true);
+
+// Enable parser caching
+scraper->enableParserCaching(true);
+```
+
 For additional settings:
 
  ```cpp
@@ -109,6 +138,11 @@ Get the scraper running:
 
 ```cpp
 scraper->run();
+
+// View performance metrics after completion
+if (metricsEnabled) {
+    std::cout << scraper->getPerformanceMetrics() << std::endl;
+}
 ```
 
 ## ⚙️ Advanced Options
