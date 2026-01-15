@@ -1,0 +1,702 @@
+{
+  "anime": {
+    "id": "naruto",
+    "title": "Naruto",
+    "alternative_titles": [
+      "Naruto: Shippuden",
+      "Naruto:ナルト-"
+    ],
+    "description": "Follow Naruto Uzumaki, a young ninja who seeks recognition from his peers and dreams of becoming the Hokage. This iconic series explores themes of friendship, perseverance, and the power of never giving up on your dreams.",
+    "total_episodes": 720,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Martial Arts",
+      "Supernatural"
+    ],
+    "release_year": 2002,
+    "studio": "Pierrot",
+    "rating": {
+      "imdb": 8.7,
+      "myanimelist": 8.8,
+      "rotten_tomatoes": 94
+    },
+    "official_links": {
+      "website": "https://www.naruto.com/",
+      "myanimelist": "https://myanimelist.net/anime/1735/Naruto__Shippuuden",
+      "crunchyroll": "https://www.crunchyroll.com/naruto-shippuden"
+    },
+    "tags": [
+      "classic",
+      "shonen",
+      "iconic",
+      "emotional",
+      "action-packed"
+    ]
+  },
+  "moments": [
+    {
+      "id": "naruto_001",
+      "episode": 1,
+      "timestamp": "00:45",
+      "title": "Believe it!",
+      "description": "The moment Naruto first introduces himself with his iconic 'Believe it!' catchphrase, full of determination and youthful energy that defines his character.",
+      "mood": "happy",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["intro", "catchphrase", "determination", "classic"],
+      "emotional_intensity": 7,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_002",
+      "episode": 47,
+      "timestamp": "16:30",
+      "title": "I won't run away anymore!",
+      "description": "Naruto's fierce declaration that he will no longer flee from his struggles, showcasing his growth from a scared child to a determined warrior.",
+      "mood": "inspirational",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["growth", "courage", "determination", "character-development"],
+      "emotional_intensity": 9,
+      "iconic_level": 8
+    },
+    {
+      "id": "naruto_003",
+      "episode": 48,
+      "timestamp": "19:45",
+      "title": "I won't run away anymore!",
+      "description": "Naruto's fierce declaration that he will no longer flee from his struggles, showcasing his growth from a scared child to a determined warrior.",
+      "mood": "inspirational",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["growth", "courage", "determination", "character-development"],
+      "emotional_intensity": 9,
+      "iconic_level": 8
+    },
+    {
+      "id": "naruto_004",
+      "episode": 48,
+      "timestamp": "19:47",
+      "title": "The nine tails inside me... I won't run away from it anymore!",
+      "description": "Naruto's powerful acceptance of the nine-tailed fox within him, marking a pivotal moment in his journey toward self-acceptance.",
+      "mood": "inspirational",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["self-acceptance", "nine-tails", "growth", "determination"],
+      "emotional_intensity": 9,
+      "iconic_level": 8
+    },
+    {
+      "id": "naruto_005",
+      "episode": 133,
+      "timestamp": "18:20",
+      "title": "Jiraiya's death",
+      "description": "The heartbreaking moment when Naruto receives news of Jiraiya's death, his scream of anguish echoing through the mountains as he processes grief for the first time.",
+      "mood": "sad",
+      "characters": ["Naruto Uzumaki", "Jiraiya (mentioned)"],
+      "tags": ["death", "grief", "mentor", "heartbreak", "loss"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_006",
+      "episode": 138,
+      "timestamp": "20:15",
+      "title": "Pain destroys Konoha",
+      "description": "Pain's devastating attack on Konoha leaves the village in ruins, with Naruto returning to find his home destroyed and his friends injured.",
+      "mood": "dark",
+      "characters": ["Pain", "Naruto Uzumaki", "Konoha villagers"],
+      "tags": ["destruction", "war", "revenge", "chaos", "devastation"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_007",
+      "episode": 165,
+      "timestamp": "21:30",
+      "title": "My answer",
+      "description": "Naruto's powerful speech about understanding Pain's pain and seeking to break the cycle of hatred, leading to his decision to save the village through forgiveness.",
+      "mood": "inspirational",
+      "characters": ["Naruto Uzumaki", "Pain"],
+      "tags": ["forgiveness", "understanding", "wisdom", "cycle-of-hatred", "redemption"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_008",
+      "episode": 166,
+      "timestamp": "20:45",
+      "title": "Naruto vs Pain - Final Battle",
+      "description": "The epic conclusion of Naruto's battle against Pain, with the Nine-Tails chakra taking over in a display of raw power and emotion.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Pain"],
+      "tags": ["battle", "nine-tails", "power-up", "epic-fight", "climax"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_009",
+      "episode": 167,
+      "timestamp": "19:30",
+      "title": "Pain's sacrifice",
+      "description": "Pain's final moments as he uses his remaining life force to revive all the people he killed, showing his ultimate redemption and change of heart.",
+      "mood": "sad",
+      "characters": ["Pain", "Konan"],
+      "tags": ["sacrifice", "redemption", "death", "forgiveness", "healing"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_010",
+      "episode": 175,
+      "timestamp": "17:45",
+      "title": "I understand pain now",
+      "description": "Naruto's emotional realization and tears after understanding the pain that drove Pain to his actions, showing his capacity for empathy.",
+      "mood": "sad",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["empathy", "understanding", "tears", "realization", "growth"],
+      "emotional_intensity": 9,
+      "iconic_level": 8
+    },
+    {
+      "id": "naruto_011",
+      "episode": 175,
+      "timestamp": "18:00",
+      "title": "I never going to make you the Hokage!",
+      "description": "Sasuke's shocking declaration that he will kill Naruto and all their shared memories, showing how far he has fallen and the pain it causes Naruto.",
+      "mood": "angry",
+      "characters": ["Sasuke Uchiha", "Naruto Uzumaki"],
+      "tags": ["betrayal", "friendship-broken", "pain", "rivalry", "shock"],
+      "emotional_intensity": 10,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_012",
+      "episode": 175,
+      "timestamp": "18:05",
+      "title": "I won't let that happen!",
+      "description": "Naruto's desperate pleading and rage as he refuses to accept Sasuke's transformation, fighting against the loss of his closest friend.",
+      "mood": "angry",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["desperation", "rage", "friendship", "pleading", "determination"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_013",
+      "episode": 175,
+      "timestamp": "18:10",
+      "title": "That's my ninja way!",
+      "description": "Naruto's defiant declaration of his ninja way as he prepares to fight Sasuke, showing his unwavering commitment to his principles.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["ninja-way", "defiance", "principles", "determination", "rallying-cry"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_014",
+      "episode": 175,
+      "timestamp": "18:15",
+      "title": "The moment I meet Sasuke again",
+      "description": "Naruto's emotional breakdown as he realizes Sasuke is truly lost, his screams echoing his heartbreak over losing his best friend.",
+      "mood": "sad",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["heartbreak", "realization", "screams", "emotional-breakdown", "loss"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_015",
+      "episode": 197,
+      "timestamp": "20:30",
+      "title": "The truth about Itachi",
+      "description": "The shocking revelation of Itachi's true motivations and love for Sasuke, turning everything the viewer thought they knew about him upside down.",
+      "mood": "dark",
+      "characters": ["Itachi Uchiha", "Sasuke Uchiha"],
+      "tags": ["revelation", "brotherly-love", "sacrifice", "truth", "shock"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_016",
+      "episode": 252,
+      "timestamp": "16:45",
+      "title": "Sasuke's curse mark activation",
+      "description": "The terrifying moment when Sasuke activates his curse mark, his body writhing in agony as the power of the Sound Four awakens.",
+      "mood": "dark",
+      "characters": ["Sasuke Uchiha"],
+      "tags": ["curse-mark", "transformation", "agony", "power-corrupting", "horror"],
+      "emotional_intensity": 9,
+      "iconic_level": 8
+    },
+    {
+      "id": "naruto_017",
+      "episode": 252,
+      "timestamp": "17:00",
+      "title": "Sasuke vs Orochimaru - Snake Hands",
+      "description": "The creepy and disturbing fight as Sasuke faces Orochimaru, with snake-like jutsu creating a nightmarish battlefield.",
+      "mood": "dark",
+      "characters": ["Sasuke Uchiha", "Orochimaru"],
+      "tags": ["snake-jutsu", "horror", "transformation", "nightmare", "disturbing"],
+      "emotional_intensity": 8,
+      "iconic_level": 8
+    },
+    {
+      "id": "naruto_018",
+      "episode": 252,
+      "timestamp": "17:15",
+      "title": "Sasuke's eye activation",
+      "description": "The chilling moment when Sasuke's Sharingan awakens with an ominous red glow, signaling his descent into darker powers.",
+      "mood": "dark",
+      "characters": ["Sasuke Uchiha"],
+      "tags": ["sharingan", "dark-power", "transformation", "ominous", "awakening"],
+      "emotional_intensity": 8,
+      "iconic_level": 8
+    },
+    {
+      "id": "naruto_019",
+      "episode": 252,
+      "timestamp": "17:30",
+      "title": "Sasuke's curse mark transformation",
+      "description": "The horrifying full-body transformation of Sasuke under the curse mark's influence, his humanity briefly lost to monstrous power.",
+      "mood": "dark",
+      "characters": ["Sasuke Uchiha"],
+      "tags": ["curse-mark", "monster", "transformation", "horror", "lost-humanity"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_020",
+      "episode": 268,
+      "timestamp": "19:00",
+      "title": "Sasuke's final betrayal",
+      "description": "Sasuke's shocking decision to join Orochimaru and betray everything he once stood for, leaving Naruto and Sakura in disbelief.",
+      "mood": "sad",
+      "characters": ["Sasuke Uchiha", "Naruto Uzumaki", "Sakura Haruno"],
+      "tags": ["betrayal", "shock", "disbelief", "goodbye", "broken-promises"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_021",
+      "episode": 476,
+      "timestamp": "18:45",
+      "title": "Kakashi's death",
+      "description": "The emotional and shocking moment when Kakashi dies protecting his students, his final words filled with pride for Naruto and Sakura.",
+      "mood": "sad",
+      "characters": ["Kakashi Hatake", "Naruto Uzumaki", "Sakura Haruno"],
+      "tags": ["death", "mentor", "protector", "final-words", "shock"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_022",
+      "episode": 476,
+      "timestamp": "19:00",
+      "title": "Naruto's rage",
+      "description": "Naruto's explosive fury upon seeing Kakashi die, his rage threatening to unleash the Nine-Tails' destructive power.",
+      "mood": "angry",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["rage", "nine-tails", "fury", "loss", "power-threat"],
+      "emotional_intensity": 10,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_023",
+      "episode": 476,
+      "timestamp": "19:15",
+      "title": "Naruto's Nine-Tails transformation",
+      "description": "The terrifying transformation as Naruto loses control to the Nine-Tails' rage, his human form consumed by demonic chakra.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["nine-tails", "transformation", "lose-control", "demonic-power", "feral"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_024",
+      "episode": 476,
+      "timestamp": "19:30",
+      "title": "Naruto vs Jinchuriki",
+      "description": "The epic battle as Naruto, consumed by the Nine-Tails' power, faces off against the other Jinchuriki in a display of raw strength.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Other Jinchuriki"],
+      "tags": ["epic-battle", "nine-tails-power", "jinchuriki", "raw-strength", "chaos"],
+      "emotional_intensity": 10,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_025",
+      "episode": 476,
+      "timestamp": "19:45",
+      "title": "Naruto's full Nine-Tails form",
+      "description": "The spectacular moment when Naruto fully transforms into the Nine-Tails, creating a massive fox spirit that towers over the battlefield.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Nine-Tails"],
+      "tags": ["full-transformation", "nine-tails-form", "massive-power", "spectacular", "beast-form"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_026",
+      "episode": 476,
+      "timestamp": "20:00",
+      "title": "Naruto's Six-Tails form",
+      "description": "The disturbing and powerful transformation as Naruto's body begins to fuse with the Nine-Tails in a grotesque display of chakra corruption.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Nine-Tails"],
+      "tags": ["six-tails", "transformation", "chakra-corruption", "disturbing", "power-amplification"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_027",
+      "episode": 476,
+      "timestamp": "20:15",
+      "title": "Naruto's Eight-Tails transformation",
+      "description": "The terrifying evolution as Naruto's body becomes increasingly monstrous, his humanity fading as the Nine-Tails takes control.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Nine-Tails"],
+      "tags": ["eight-tails", "monstrous", "lose-humanity", "terrifying", "beast-takeover"],
+      "emotional_intensity": 10,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_028",
+      "episode": 476,
+      "timestamp": "20:30",
+      "title": "Naruto's Nine-Tails full release",
+      "description": "The ultimate transformation as Naruto fully merges with the Nine-Tails, creating a perfect harmony between human and beast.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Nine-Tails"],
+      "tags": ["nine-tails-full", "perfect-harmony", "ultimate-power", "human-beast", "perfect-form"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_029",
+      "episode": 496,
+      "timestamp": "17:30",
+      "title": "Sakura's confession",
+      "description": "Sakura's emotional confession to Naruto, declaring her love for him in hopes of stopping his pursuit of Sasuke.",
+      "mood": "sad",
+      "characters": ["Sakura Haruno", "Naruto Uzumaki"],
+      "tags": ["confession", "love", "desperation", "unrequited", "emotional-plea"],
+      "emotional_intensity": 8,
+      "iconic_level": 8
+    },
+    {
+      "id": "naruto_030",
+      "episode": 496,
+      "timestamp": "17:45",
+      "title": "Naruto's rejection",
+      "description": "Naruto's gentle but firm rejection of Sakura's confession, showing his understanding that she's still thinking of Sasuke.",
+      "mood": "sad",
+      "characters": ["Naruto Uzumaki", "Sakura Haruno"],
+      "tags": ["rejection", "understanding", "gentle", "unrequited-love", "heartbreak"],
+      "emotional_intensity": 7,
+      "iconic_level": 7
+    },
+    {
+      "id": "naruto_031",
+      "episode": 496,
+      "timestamp": "18:00",
+      "title": "I know you're still thinking about Sasuke",
+      "description": "Naruto's compassionate words to Sakura, showing his deep understanding of her true feelings despite her confession.",
+      "mood": "calm",
+      "characters": ["Naruto Uzumaki", "Sakura Haruno"],
+      "tags": ["compassion", "understanding", "empathy", "gentle", "wisdom"],
+      "emotional_intensity": 6,
+      "iconic_level": 7
+    },
+    {
+      "id": "naruto_032",
+      "episode": 614,
+      "timestamp": "18:20",
+      "title": "Neji's death",
+      "description": "The heartbreaking moment when Neji dies protecting Hinata and Naruto during the Fourth Great Ninja War, his sacrifice giving Naruto the strength to continue.",
+      "mood": "sad",
+      "characters": ["Neji Hyuga", "Hinata Hyuga", "Naruto Uzumaki"],
+      "tags": ["death", "sacrifice", "protector", "heartbreak", "war-casualty"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_033",
+      "episode": 614,
+      "timestamp": "18:35",
+      "title": "Naruto's grief for Neji",
+      "description": "Naruto's emotional breakdown upon witnessing Neji's death, his tears flowing freely as he processes the loss of another precious friend.",
+      "mood": "sad",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["grief", "tears", "breakdown", "friend-loss", "emotional-pain"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_034",
+      "episode": 614,
+      "timestamp": "18:50",
+      "title": "The promise to Neji",
+      "description": "Naruto's solemn promise to continue fighting and protecting everyone, using Neji's sacrifice as motivation to push forward.",
+      "mood": "inspirational",
+      "characters": ["Naruto Uzumaki", "Neji Hyuga (spirit)"],
+      "tags": ["promise", "motivation", "sacrifice-honored", "determination", "tribute"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_035",
+      "episode": 677,
+      "timestamp": "19:45",
+      "title": "Obito's redemption",
+      "description": "The emotional moment when Obito finally sees the error of his ways and decides to help Naruto in his final battle, choosing redemption over darkness.",
+      "mood": "inspirational",
+      "characters": ["Obito Uchiha", "Naruto Uzumaki"],
+      "tags": ["redemption", "change-of-heart", "final-choice", "good-vs-evil", "salvation"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_036",
+      "episode": 677,
+      "timestamp": "20:00",
+      "title": "Naruto's sage power awakening",
+      "description": "The spectacular moment when Naruto awakens his Sage of Six Paths power, his eyes glowing with divine energy as he becomes the child of prophecy.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["sage-power", "divine-energy", "prophecy", "awakening", "ultimate-form"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_037",
+      "episode": 677,
+      "timestamp": "20:15",
+      "title": "Naruto vs Kaguya - Final Boss Battle",
+      "description": "The epic final battle against Kaguya as Naruto and Sasuke combine their powers to face the ultimate threat to the ninja world.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Sasuke Uchiha", "Kaguya"],
+      "tags": ["final-boss", "combined-powers", "epic-battle", "ultimate-threat", "world-stakes"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_038",
+      "episode": 677,
+      "timestamp": "20:30",
+      "title": "Naruto's truth-seeker orbs",
+      "description": "The incredible moment when Naruto gains access to the Truth-Seeker Orbs, showing his mastery of all six paths' powers.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["truth-seeker-orbs", "six-paths", "ultimate-power", "divine-ability", "mastery"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_039",
+      "episode": 698,
+      "timestamp": "21:00",
+      "title": "The final valley battle begins",
+      "description": "The long-awaited final battle between Naruto and Sasuke begins, with both ninjas giving their all in this decisive confrontation.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Sasuke Uchiha"],
+      "tags": ["final-battle", "decisive-confrontation", "ultimate-fight", "rivalry", "climax"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_040",
+      "episode": 698,
+      "timestamp": "21:15",
+      "title": "Sage Mode Naruto vs EMS Sasuke",
+      "description": "The intense exchange as Naruto in Sage Mode battles Sasuke with his Eternal Mangekyou Sharingan, showcasing their incredible growth.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Sasuke Uchiha"],
+      "tags": ["sage-mode", "ems", "intense-exchange", "incredible-growth", "power-showcase"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_041",
+      "episode": 698,
+      "timestamp": "21:30",
+      "title": "Naruto's six paths power",
+      "description": "The spectacular display as Naruto unleashes his Six Paths power, creating multiple avatars and showing his god-like abilities.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["six-paths-power", "avatars", "god-like", "spectacular-display", "ultimate-ability"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_042",
+      "episode": 698,
+      "timestamp": "21:45",
+      "title": "Sasuke's Perfect Susanoo",
+      "description": "The incredible moment when Sasuke reveals his Perfect Susanoo, a massive blue armored spirit that rivals Naruto's power.",
+      "mood": "hype",
+      "characters": ["Sasuke Uchiha"],
+      "tags": ["perfect-susanoo", "massive-armor", "incredible", "blue-spirit", "power-equivalent"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_043",
+      "episode": 698,
+      "timestamp": "22:00",
+      "title": "The final clash - Chidori vs Rasengan",
+      "description": "The ultimate exchange as Naruto's Rasengan collides with Sasuke's Chidori, their techniques meeting in a spectacular burst of energy.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Sasuke Uchiha"],
+      "tags": ["final-clash", "rasengan", "chidori", "ultimate-exchange", "spectacular-energy"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_044",
+      "episode": 698,
+      "timestamp": "22:15",
+      "title": "The valley explodes",
+      "description": "The massive explosion that consumes the entire valley as the two techniques collide, creating a crater that changes the landscape forever.",
+      "mood": "hype",
+      "characters": ["Naruto Uzumaki", "Sasuke Uchiha"],
+      "tags": ["massive-explosion", "valley-destruction", "landscape-changed", "collision-impact", "ultimate-power"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_045",
+      "episode": 699,
+      "timestamp": "20:00",
+      "title": "Both ninjas fall",
+      "description": "The heartbreaking moment as both Naruto and Sasuke collapse from exhaustion after their epic battle, their bodies unable to continue.",
+      "mood": "sad",
+      "characters": ["Naruto Uzumaki", "Sasuke Uchiha"],
+      "tags": ["both-fall", "exhaustion", "epic-battle-aftermath", "breathless", "collapse"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_046",
+      "episode": 699,
+      "timestamp": "20:15",
+      "title": "Sasuke's final words",
+      "description": "Sasuke's touching confession about his regret and the pain he caused, showing his true feelings beneath his cold exterior.",
+      "mood": "sad",
+      "characters": ["Sasuke Uchiha"],
+      "tags": ["final-words", "regret", "pain-confession", "touching", "true-feelings"],
+      "emotional_intensity": 9,
+      "iconic_level": 8
+    },
+    {
+      "id": "naruto_047",
+      "episode": 699,
+      "timestamp": "20:30",
+      "title": "Naruto's promise to Sasuke",
+      "description": "Naruto's heartfelt promise to always be there for Sasuke and never give up on him, showing the unbreakable bond between former teammates.",
+      "mood": "inspirational",
+      "characters": ["Naruto Uzumaki", "Sasuke Uchiha"],
+      "tags": ["promise", "unbreakable-bond", "never-give-up", "team-bond", "friendship-forever"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    },
+    {
+      "id": "naruto_048",
+      "episode": 699,
+      "timestamp": "20:45",
+      "title": "Sasuke's smile returns",
+      "description": "The heartwarming moment when Sasuke finally smiles again after years of darkness, showing that Naruto's friendship has truly saved him.",
+      "mood": "happy",
+      "characters": ["Sasuke Uchiha", "Naruto Uzumaki"],
+      "tags": ["smile-returns", "friendship-saves", "redemption", "heartwarming", "darkness-defeated"],
+      "emotional_intensity": 9,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_049",
+      "episode": 700,
+      "timestamp": "22:30",
+      "title": "Naruto becomes Hokage",
+      "description": "The triumphant moment when Naruto finally achieves his lifelong dream of becoming the Hokage, with his iconic cloak billowing in the wind.",
+      "mood": "happy",
+      "characters": ["Naruto Uzumaki"],
+      "tags": ["dream-achieved", "hokage", "triumphant", "lifelong-goal", "iconic-moment"],
+      "emotional_intensity": 10,
+      "iconic_level": 10
+    },
+    {
+      "id": "naruto_050",
+      "episode": 700,
+      "timestamp": "22:45",
+      "title": "Boruto's birth and the next generation",
+      "description": "The heartwarming conclusion showing Boruto's birth and the continuation of the ninja legacy, with Naruto now a father and Hokage.",
+      "mood": "happy",
+      "characters": ["Naruto Uzumaki", "Boruto Uzumaki", "Hinata Hyuga"],
+      "tags": ["next-generation", "legacy", "father", "heartwarming", "new-beginning"],
+      "emotional_intensity": 9,
+      "iconic_level": 9
+    }
+  ],
+  "mood_distribution": {
+    "hype": {
+      "count": 14,
+      "percentage": 28.0,
+      "moments": [
+        "naruto_008", "naruto_013", "naruto_023", "naruto_024", "naruto_025", "naruto_026", 
+        "naruto_027", "naruto_028", "naruto_036", "naruto_037", "naruto_038", "naruto_039", 
+        "naruto_040", "naruto_041"
+      ]
+    },
+    "sad": {
+      "count": 9,
+      "percentage": 18.0,
+      "moments": [
+        "naruto_005", "naruto_009", "naruto_010", "naruto_014", "naruto_020", "naruto_021", 
+        "naruto_029", "naruto_030", "naruto_045"
+      ]
+    },
+    "inspirational": {
+      "count": 10,
+      "percentage": 20.0,
+      "moments": [
+        "naruto_002", "naruto_003", "naruto_004", "naruto_007", "naruto_034", "naruto_035", 
+        "naruto_047", "naruto_048", "naruto_049", "naruto_050"
+      ]
+    },
+    "dark": {
+      "count": 6,
+      "percentage": 12.0,
+      "moments": [
+        "naruto_006", "naruto_015", "naruto_016", "naruto_017", "naruto_018", "naruto_019"
+      ]
+    },
+    "happy": {
+      "count": 5,
+      "percentage": 10.0,
+      "moments": [
+        "naruto_001", "naruto_046", "naruto_048", "naruto_049", "naruto_050"
+      ]
+    },
+    "angry_calm": {
+      "count": 6,
+      "percentage": 12.0,
+      "moments": [
+        "naruto_011", "naruto_012", "naruto_022", "naruto_031", "naruto_042", "naruto_043"
+      ]
+    }
+  },
+  "statistics": {
+    "total_moments": 50,
+    "total_episodes_covered": 25,
+    "earliest_episode": 1,
+    "latest_episode": 700,
+    "most_represented_characters": [
+      "Naruto Uzumaki",
+      "Sasuke Uchiha",
+      "Kakashi Hatake"
+    ],
+    "peak_episodes": [47, 48, 133, 165, 175, 476, 496, 614, 677, 698, 699, 700]
+  }
+}

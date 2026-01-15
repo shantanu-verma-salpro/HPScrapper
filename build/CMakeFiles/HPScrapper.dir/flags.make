@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = -I/usr/include/lexbor
 
-CXX_FLAGS = -O3 -march=native -mtune=native -flto -ffast-math -funroll-loops -finline-functions -fomit-frame-pointer -DNDEBUG -std=gnu++17 -flto=auto -fno-fat-lto-objects
+CXX_FLAGS = -march=native -O3 -march=native -mtune=native -flto -ffast-math -funroll-loops -finline-functions -fomit-frame-pointer -DNDEBUG -std=gnu++17 -flto=auto -fno-fat-lto-objects
 
